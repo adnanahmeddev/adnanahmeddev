@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Adnan 👋
 
-<!--
-**adnanahmeddev/adnanahmeddev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data & Business Analyst** based in Glasgow, UK. I turn messy data into clear decisions.
 
-Here are some ideas to get you started:
+- 🎓 MSc Marketing Analytics, University of Stirling · MSc Information Technology, University of Sargodha
+- 💼 6+ years building websites and digital products as a Certified Webflow Expert, and founder of ZevGeeks
+- 📊 Currently learning: SQL, Power BI (working towards PL-300), Python (pandas) and business analysis (IIBA ECBA)
+- 🌐 Portfolio: [adnandev.co.uk](https://adnandev.co.uk)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools
+
+**Data:** SQL (PostgreSQL) · Excel · Power BI · Tableau · Python (pandas) · Statistics  
+**Business analysis:** Requirements · User stories · BPMN process mapping · Stakeholder analysis  
+**Web:** Webflow · HTML · CSS · JavaScript · Next.js
+
+## 📁 Featured projects
+
+| Project | Tools | Status |
+|---|---|---|
+| [Data Analyst Portfolio](https://github.com/adnanahmeddev/data-analyst-portfolio) | SQL, Excel, Power BI, Python, Tableau | 🚧 In progress |
+
+More case studies are added as I complete each phase of my learning plan.
+
+## 📜 Certifications (in progress)
+
+- Microsoft PL-300: Power BI Data Analyst Associate
+- IIBA ECBA: Entry Certificate in Business Analysis
+- Tableau Certified Data Analyst
+
+## 📫 Get in touch
+
+Open to Data Analyst and Business Analyst roles in the UK. Reach me through [adnandev.co.uk](https://adnandev.co.uk).
